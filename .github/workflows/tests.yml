@@ -27,4 +27,6 @@ jobs:
         python -m pip install --upgrade pip
         pip install nltk
     - name: Run tests
-      run: python -m unittest discover -s tests -t . -v
+      run: |
+        python -m unittest discover -s tests -t . -v
+        cd src && python -m unittest solvertests -v

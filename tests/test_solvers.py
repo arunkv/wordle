@@ -4,6 +4,7 @@ import math
 import unittest
 from unittest import mock
 
+from constants import PARALLEL_THRESHOLD
 from entropysolver import EntropySolver
 from positionprobabilitysolver import PositionProbabilitySolver
 from wordprobabilitysolver import WordProbabilitySolver
@@ -67,7 +68,7 @@ class EntropySolverTest(unittest.TestCase):
     def test_parallel_matches_serial(self):
         """The multiprocessing path gives the same scores as the serial one."""
         path = WORDS_DIR / 'wordle-answers-alphabetical.txt'
-        words = path.read_text(encoding='utf-8').split()[:800]
+        words = path.read_text(encoding='utf-8').split()[:PARALLEL_THRESHOLD]
         serial = EntropySolver.compute_entropy(words, parallel=False)
         parallel = EntropySolver.compute_entropy(words, parallel=True)
         # Word order among equal scores depends on which process finishes first

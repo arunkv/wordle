@@ -16,8 +16,8 @@ from responses import get_response_non_interactive, process_response
 
 from tests import WORDS_DIR
 
-# `wordle` configures logging to a file in the current directory when imported
-with mock.patch.object(logging, 'basicConfig'):
+# `wordle` creates and logs to a file in the current directory when imported
+with mock.patch.object(logging, 'basicConfig'), mock.patch('os.open'), mock.patch('os.close'):
     import wordle
 
 ANSWERS = WORDS_DIR / 'wordle-answers-alphabetical.txt'
