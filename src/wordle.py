@@ -75,6 +75,10 @@ def parse_arguments():
         parser.error("-w|--word argument should not be used without -n|--non-interactive")
     args.len = args.len or constants.DEFAULT_WORD_LENGTH
     args.tries = args.tries or constants.DEFAULT_TRIES
+    if args.word is not None:
+        args.word = args.word.strip().lower()
+        if len(args.word) != args.len:
+            parser.error(f"-w|--word must be {args.len} letters long; use -l|--len to change")
     return args
 
 
