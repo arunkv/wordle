@@ -161,6 +161,7 @@ def solver_worker(all_words, word, args, solver, stats):
                 quiet_print(args.quiet, f"Guess changed to: {guess}")
             else:
                 break
+        # A guess chosen by the user need not be one of the remaining candidates
         if guess in words:
             words.remove(guess)
         display_response(args.quiet, response)

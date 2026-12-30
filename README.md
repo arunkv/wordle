@@ -85,6 +85,10 @@ Success Rate: 100.0 %
 Solve Time Per Game: 9226 ms
 ```
 
+## Tests
+
+`python -m unittest discover -s tests -t .`
+
 ## Statistics
 
 ### Letter Position Probability
@@ -121,7 +125,7 @@ _Timing from 2020 M1 MacBook Pro (8 cores)_
 
 ## CI Status
 
-[![CodeQL](https://github.com/arunkv/wordle/actions/workflows/codeql.yml/badge.svg)](https://github.com/arunkv/wordle/actions/workflows/codeql.yml) [![Pylint](https://github.com/arunkv/wordle/actions/workflows/pylint.yml/badge.svg)](https://github.com/arunkv/wordle/actions/workflows/pylint.yml) 
+[![CodeQL](https://github.com/arunkv/wordle/actions/workflows/codeql.yml/badge.svg)](https://github.com/arunkv/wordle/actions/workflows/codeql.yml) [![Pylint](https://github.com/arunkv/wordle/actions/workflows/pylint.yml/badge.svg)](https://github.com/arunkv/wordle/actions/workflows/pylint.yml) [![Tests](https://github.com/arunkv/wordle/actions/workflows/tests.yml/badge.svg)](https://github.com/arunkv/wordle/actions/workflows/tests.yml)
 
 ## License
 

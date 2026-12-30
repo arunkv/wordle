@@ -1,0 +1,3 @@
+[MAIN]
+# The application modules in src import each other by bare name
+source-roots=src
